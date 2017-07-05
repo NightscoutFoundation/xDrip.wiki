@@ -1,0 +1,1 @@
+The documentation of this project can be found in the documentation folder: https://github.com/NightscoutFoundation/xDrip/tree/master/Documentation
