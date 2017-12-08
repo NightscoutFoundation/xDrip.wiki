@@ -9,8 +9,9 @@ To make the process as easy as possible, all of the required files and a **PDF g
 Watches supported so far, click to download the care pack:
 
 * [Asus Zenwatch 2 (models WI501Q & WI502Q) care pack ZIP download](https://drive.google.com/open?id=1Gk_Fbi98AkjLmSBTmVJ7_pq9dy7xF7Ld)
-* [LG G Watch (model W100) care pack ZIP download](https://drive.google.com/open?id=1z2ovSF66V_k7H49Wi_VHuBqPi0_2xpwk)
+* [Asus Zenwatch 3 (model WI503Q) care pack ZIP download](https://drive.google.com/open?id=1SjIUQ5A6Gsa6dHOxjFF09vzOS8UCA0-T)
 * [Huawei Watch care pack ZIP download](https://drive.google.com/open?id=1zYUDeJr2Xp__aZhQwVzTK6fbwTH8ErgT)
+* [LG G Watch (model W100) care pack ZIP download](https://drive.google.com/open?id=1z2ovSF66V_k7H49Wi_VHuBqPi0_2xpwk)
 * [Polar M600 watch care pack ZIP download](https://drive.google.com/open?id=1kuwtUWlqOfn41o3ArFU4V4SMlg5WfmUd)
 
 more coming soon hopefully!
