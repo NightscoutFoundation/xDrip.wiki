@@ -14,4 +14,8 @@ Watches supported so far, click to download the care pack:
 * [LG G Watch (model W100) care pack ZIP download](https://drive.google.com/open?id=1z2ovSF66V_k7H49Wi_VHuBqPi0_2xpwk)
 * [Polar M600 watch care pack ZIP download](https://drive.google.com/open?id=1kuwtUWlqOfn41o3ArFU4V4SMlg5WfmUd)
 
-more coming soon hopefully!
+more watches coming soon hopefully!
+
+***
+
+[_patch technical information_](https://gist.github.com/jamorham/8f57dcf0821e0327e22fbe7041bd738f)
