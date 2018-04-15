@@ -30,3 +30,9 @@ The same thing could happen in reverse if the G5 Transmitter stops producing glu
 ### How to turn it off
 
 At any point you should be able to uncheck the `G5 Internal Algorithm` preference item and things will return to the typical xDrip+ behavior.
+
+### How to provide debugging information
+
+Before you collect any log information to assist debugging, if things don't work properly. You should follow the instructions here to enable mega logging for the OB1 Collector.
+
+https://github.com/NightscoutFoundation/xDrip/wiki/Enabling-Debugging-for-OB1-collector
