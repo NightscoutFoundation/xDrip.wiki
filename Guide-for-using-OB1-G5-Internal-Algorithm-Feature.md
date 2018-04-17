@@ -21,6 +21,10 @@ After you have done this when the G5 next wakes up (5 minutes later..) it will r
 
 After 2 hours this will change to `Calibration Requested` and you should receive a notification pop-up on your phone which when you tap it will ask you for two initial calibration blood test values. Enter these and then in the `G5 Status` page you should see `G5 Algorithm: Data Received` if you see that then it is working!
 
+### Known limitations
+
+G5 Firmware version 1.0.0.17 (very old) doesn't support back-filling so if you are using a transmitter with that firmware or older then the back-filling feature will not work.
+
 ### Things to watch out for:
 
 xDrip will try to use its own algorithm if it isn't getting any glucose numbers from the G5 Transmitter. This means it may also ask you to calibrate before the G5 Transmitter has gone through the warm-up process. So you will start getting numbers that are still from the xDrip algorithm and then get asked again for a double calibration at which point numbers after that will be coming from the G5 Transmitter itself. This is a source of confusion which is likely to get handled better in the future but due to the early experimental state of this feature this hasn't been handled properly yet.
