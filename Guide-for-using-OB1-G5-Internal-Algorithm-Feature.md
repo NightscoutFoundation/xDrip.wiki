@@ -2,7 +2,13 @@ This feature uses the internal algorithm of the G5 Transmitter to calculate gluc
 
 This is a new experimental feature which will likely be expanded over time. Because it is a little confusing to use at the moment this mini-guide is designed to help!
 
-### You can use this if all of the following are true:
+### Why would I want to do this?
+
+Using the native G5 transmitter to calculate the glucose values should mean that these are as close to the official algorithm results as possible. There is however no guarantee that this feature has been implemented correctly so please observe caution and care.
+
+Back-filling is also a feature of using the native G5 for calculations. You should find that xDrip will back-fill missing values up to 3 hours when returning from being out of range etc.
+
+### You can use this feature if all of the following are true:
 
 - [x] You are using your phone as a collector
 - [x] Your phone works with the G5 OB1 Collector enabled
