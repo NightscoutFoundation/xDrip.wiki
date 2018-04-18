@@ -6,8 +6,8 @@ This is a new experimental feature which will likely be expanded over time. Beca
 
 - [x] You are using your phone as a collector
 - [x] Your phone works with the G5 OB1 Collector enabled
-- [x] You are using a version from the 15th April 2018 onward.
-- [x] Your G5 Transmitter days shows as less than 100
+- [x] You are using a version from the 16th April 2018 onward.
+- [x] Your G5 Transmitter days shows as less than 90
 - [x] You are prepared for some possible confusion!
 - [x] You are prepared for a 2 hour warm up period where you may have no glucose data.
 
