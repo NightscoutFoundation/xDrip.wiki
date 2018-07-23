@@ -1,4 +1,4 @@
-## xDrip+ supports the Medtrum A6 CGM since the July 20th release.
+## xDrip+ supports the Medtrum A6 CGM since the July 23rd release.
 
 You can check which version of xDrip you are running by looking in the `System Status` classic status tab. The easiest way to update to a newer version if yours is too old is to [enable the Nightlies update channel.](https://github.com/NightscoutFoundation/xDrip/wiki/How-to-get-the-Nightlies-on-Automatic-Update)  
 
@@ -33,7 +33,9 @@ The `System Status` screen -> `Medtrum A6` tab is your friend. This should tell 
 * Starting a sensor
 * Sending calibrations to the A6 transmitter
 * Getting glucose values from the A6 native algorithm
-* Backfilling
+* Using xDrip's calibration algorithms
+* Dual plot showing both algorithms
+* Back-filling
 * Status display
 * Standard xDrip integration as a CGM source
 
@@ -43,11 +45,11 @@ The `System Status` screen -> `Medtrum A6` tab is your friend. This should tell 
 
 ### What doesn't quite work:
 
-* Still some question marks over using xDrip's algorithm with the A6 raw data. This can work, but the way the sensor behaves during the first few hours/days is unexpected and the slope limits need to be correctly handled which at the moment they are not. To solve this may require a fair bit of real data being gathered during the first days of the sensor which needs more users testing.  Currently it is much more advisable to use the A6 native algorithm.
+* Still some question marks over using xDrip's algorithm with the A6 raw data. This does work, but the way the sensor behaves during the first few hours/days is slightly unexpected you may need to frequently re-calibrate during the first few days. Currently it is more advisable to use the A6 native algorithm but we would welcome real-world feedback as to the performance of using xDrip algorithm with the A6. You can instantly switch between either algorithm via the settings.
 
 * User Interface integration is incomplete when compared to things like G5 where pop-ups will notify of calibration, sensor error states will also be brought to your attention. With the current implementation you must check in `System Status` -> `Medtrum A6` tab to find out what might be going on if it isn't working smoothly.
 
-* Some more finesse may be needed to robust fail safes to ensure the collector never fails. Not enough testing hours have been accumulated yet to know what the edge case failure conditions may be on various handsets etc.
+* Some more finesse may be needed to robust fail safes to ensure the collector never fails. Not enough testing hours have been accumulated yet to know what the edge case failure conditions may be on various handsets etc. Broadly though the A6 appears to be the most reliable of all collectors, in part due to its modern implementation.
 
 ***
 
@@ -55,7 +57,7 @@ The `System Status` screen -> `Medtrum A6` tab is your friend. This should tell 
 
 * The A6 is interesting in that it appears to lend itself particularly well to whole-house-coverage implementations. If there is significant interest in this then I can put something together for it.
 
-* Once the use of xDrip calibration on the sensor is working properly, how does it compare to the native algorithm? Can calibration plugins like Datricsae improve the MARD results?
+* Once the use of xDrip calibration on the sensor is confirmed as working properly, how does it compare to the native algorithm? Can calibration plugins like Datricsae improve the MARD results?
 
 * Translation of the various Medtrum related language text strings to the locales where the A6 is available.
 
