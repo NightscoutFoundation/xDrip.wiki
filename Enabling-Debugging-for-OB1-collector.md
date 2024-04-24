@@ -4,5 +4,5 @@ If you are wishing to submit logs to assist with debugging the collector on a pa
 
 To do this the `Extra Tags for Logging` need to be set to `Ob1G5CollectionService:v,Ob1G5StateMachine:v` the easiest way to set this is to scan this QR code using the `Settings` -> `Auto configure` option.
 
-![](https://chart.googleapis.com/chart?chs=250x250&cht=qr&chl=xdpref:eJyrVkqtKClKjC9JTC%2BOT8svis/JT0/PzEtXslLyTzJ0N3XOz8lJTS7JzM8LTi0qy0xOtSrTAUsElySWpPomJmdk5gHFlGoB7UgatA==&choe=UTF-8&/barcode.jpg)
+![](https://quickchart.io/qr?text=xdpref%3AeJyrVkqtKClKjC9JTC%2BOT8svis%2FJT0%2FPzEtXslLyTzJ0N3XOz8lJTS7JzM8LTi0qy0xOtSrTAUsElySWpPomJmdk5gHFlGoB7UgatA%3D%3D&size=300)
 
